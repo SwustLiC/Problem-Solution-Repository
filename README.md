@@ -6,3 +6,4 @@
 
 ### Orca / DSH
 - [Orca 使用 DSH 时模型选择器只能选默认模型 —— 排查与解决](records/orca-dsh/2026-12-29-orca-dsh-model-selector-only-default.md)
+- [Orca Windows 本机 dsh 模型调用配置与 dsh-tui 修复 —— 排查与解决](records/orca-dsh/2026-12-30-windows-orca-dsh-setup.md)
